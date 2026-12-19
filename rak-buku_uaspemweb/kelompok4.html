@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rak Buku Digital - UAS Pemrograman Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Rak Buku Digital</h1>
+      <p>Catat buku yang ingin dibaca, sedang dibaca, dan sudah selesai.</p>
+      <p class="team">Nama Anda / Kelompok ... | UAS Pemrograman Web</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="status" class="status">Memeriksa koneksi database...</p>
+
+    <section class="counts">
+      <div><strong id="cAll">0</strong> Semua</div>
+      <div><strong id="cWant">0</strong> Ingin dibaca</div>
+      <div><strong id="cNow">0</strong> Sedang dibaca</div>
+      <div><strong id="cDone">0</strong> Selesai</div>
+    </section>
+
+    <section class="panel">
+      <h2>Tambah buku</h2>
+      <form id="formBuku" class="form">
+        <label>Judul<input id="fJudul" required></label>
+        <label>Penulis<input id="fPenulis" required></label>
+        <label>Genre<input id="fGenre" placeholder="Novel, Sains, ..."></label>
+        <label>Status
+          <select id="fStatus">
+            <option>Ingin dibaca</option><option>Sedang dibaca</option><option>Selesai</option>
+          </select>
+        </label>
+        <label>Rating (1-5)<input id="fRating" type="number" min="1" max="5" placeholder="Opsional"></label>
+        <button type="submit">Simpan buku</button>
+      </form>
+    </section>
+
+    <section class="tools">
+      <input id="cari" type="search" placeholder="Cari judul atau penulis...">
+      <select id="filterStatus">
+        <option value="">Semua status</option>
+        <option>Ingin dibaca</option><option>Sedang dibaca</option><option>Selesai</option>
+      </select>
+    </section>
+
+    <section id="grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="wrap foot">HTML, CSS, JavaScript, Supabase, GitHub, Vercel</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
