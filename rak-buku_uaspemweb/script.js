@@ -1,5 +1,5 @@
 // ====== KONFIGURASI SUPABASE (ganti dengan milik Anda) ======
-const SUPABASE_URL = "https://xroqnwnvpcuwfsrleays.supabase.co/rest/v1/";
+const SUPABASE_URL = "https://xroqnwnvpcuwfsrleays.supabase.co";
 const SUPABASE_KEY = "sb_publishable_MZe6lsWgGO5tOJN2P9kfgQ_SsH4D8q4";
 const TABLE = "buku";
 // =============================================================
